@@ -1,0 +1,111 @@
+<section class="skills-tecnologias">
+  <div class="circles">
+    <div class="circle circle--1"></div>
+    <div class="circle circle--2"></div>
+    <div class="circle circle--3"></div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title section-title--white">Skills</h2>
+
+    <p class="skills-tecnologias__subtitle">Tecnologías y Herramientas</p>
+
+    <div class="skills-tecnologias__section">
+      <h3 class="skills-tecnologias__heading">Tecnologías</h3>
+      <div class="skills-grid">
+        @for (skill of techSkills; track skill.id) {
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            @switch (skill.icon) {
+            @case ('html') {
+            <img src="img/icons/html-5.png" alt="HTML">
+            }
+            @case ('css') {
+            <img src="img/icons/css-3.png" alt="CSS">
+            }
+            @case ('scss') {
+            <img src="img/icons/scss.png" alt="SCSS" style="border-radius: 50%;">
+            }
+            @case ('javascript') {
+            <img src="img/icons/js.png" alt="JavaScript">
+            }
+            @case ('angular') {
+            <img src="img/icons/angular-icon.webp" alt="Angular">
+            }
+            @case ('typescript') {
+            <img src="img/icons/typescript.svg" alt="TypeScript">
+            }
+            @case ('ionic') {
+            <img src="img/icons/ionic.webp" alt="Ionic" style="border-radius: 50%;"> }
+            @case ('bootstrap') {
+            <img src="img/icons/Bootstrap_logo.svg.png" alt="Bootstrap">
+            }
+            @case ('java') {
+            <img src="img/icons/java.png" alt="Java">
+            }
+            @case ('spring') {
+            <img src="img/icons/spring-icon.svg" alt="Spring">
+            }
+            @case ('springboot') {
+            <img src="img/icons/Spring_Boot.svg.png" alt="Spring Boot">
+            }
+            @case ('mysql') {
+            <img src="img/icons/mysl.png" alt="MySQL">
+            }
+            @case ('postgresql') {
+            <img src="img/icons/Postgresql.png" alt="PostgreSQL">
+            }
+            @case ('aws') {
+            <img src="img/icons/aws-icon.webp" alt="AWS">
+            }
+            }
+          </div>
+          <span class="skill-card__name">{{ skill.name }}</span>
+        </div>
+        }
+      </div>
+    </div>
+
+    <div class="skills-tecnologias__section">
+      <h3 class="skills-tecnologias__heading">Herramientas</h3>
+      <div class="skills-grid">
+        @for (tool of tools; track tool.id) {
+        <div class="skill-card">
+          <div class="skill-card__icon">
+            @switch (tool.icon) {
+            @case ('git') {
+            <img src="img/icons/git-icon.svg" alt="Git">
+            }
+            @case ('github') {
+            <img src="img/icons/GitHub.png" alt="GitHub">
+            }
+            @case ('vscode') {
+            <img src="img/icons/Visual_Studio_Code_1.35_icon.svg.png" alt="VS Code">
+            }
+            @case ('intellij') {
+            <img src="img/icons/JetBrains_IntelliJ_IDEA_Product_Icon.svg.png" alt="IntelliJ">
+            }
+            @case ('postman') {
+            <img src="img/icons/postman-icon.webp" alt="Postman">
+            }
+            @case ('docker') {
+            <img src="img/icons/docker.webp" alt="Docker">
+            }
+            @case ('n8n') {
+            <img src="img/icons/n8n-color.png" alt="n8n">
+            }
+            @case ('claude') {
+            <img src="img/icons/claude-ai.svg" alt="Claude Code">
+            }
+            @case ('ollama') {
+            <img src="img/icons/Ollama-logo.svg.png" alt="Ollama">
+            }
+            }
+          </div>
+          <span class="skill-card__name">{{ tool.name }}</span>
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

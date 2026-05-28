@@ -1,0 +1,33 @@
+<section class="skills-metodologias">
+  <div class="circles">
+    <div class="circle circle--1"></div>
+    <div class="circle circle--2"></div>
+    <div class="circle circle--3"></div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title section-title--white">Metodologías y Modelado</h2>
+
+    <div class="met-grid">
+      @for (item of methodologies; track item.id) {
+        <div class="met-card">
+          <div class="met-card__icon">
+            @switch (item.icon) {
+              @case ('scrum') {
+                <img src="img/icons/scrum.png" alt="Scrum">
+              }
+              @case ('uml') {
+                <img src="img/icons/uml.png" alt="UML">
+              }
+              @case ('kanban') {
+                <img src="img/icons/kanban.png" alt="Kanban">
+              }
+            }
+          </div>
+          <h3 class="met-card__title">{{ item.title }}</h3>
+          <p class="met-card__desc">{{ item.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

@@ -1,1 +1,144 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --orange: #F15A24;
+  --orange-light: #F7A072;
+  --orange-dark: #C94A1E;
+  --brown: #7D3E1A;
+  --dark: #1A1A1A;
+  --dark-secondary: #2A2A2A;
+  --gray: #6B6B6B;
+  --light-gray: #D1D1D1;
+  --white: #FFFFFF;
+  --bg-dark: #121212;
+  --bg-card: #1E1E1E;
+  --text-primary: #FFFFFF;
+  --text-secondary: #B0B0B0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+
+  &::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--orange);
+    margin: 0.75rem auto 0;
+    border-radius: 2px;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+
+  &-primary {
+    background: var(--orange);
+    color: var(--white);
+
+    &:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(241, 90, 36, 0.4);
+    }
+  }
+
+  &-dark {
+    background: #000;
+    color: var(--white);
+
+    &:hover {
+      background: #333;
+      transform: translateY(-2px);
+    }
+  }
+
+  &-blue {
+    background: #3B82F6;
+    color: var(--white);
+
+    &:hover {
+      background: #2563EB;
+      transform: translateY(-2px);
+    }
+  }
+
+  &-outline {
+    background: transparent;
+    color: var(--orange);
+    border: 2px solid var(--orange);
+
+    &:hover {
+      background: var(--orange);
+      color: var(--white);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 3rem 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+}

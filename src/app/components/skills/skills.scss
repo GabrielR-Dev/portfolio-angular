@@ -1,0 +1,38 @@
+.skills-page {
+  &__tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1.5rem 1rem 0;
+    background: var(--bg-dark);
+    flex-wrap: wrap;
+  }
+
+  &__tab {
+    padding: 0.6rem 1.5rem;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: transparent;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      color: var(--white);
+    }
+
+    &.active {
+      color: var(--white);
+      background: var(--orange);
+      border-bottom-color: var(--orange-dark);
+    }
+  }
+
+  &__tab-icon {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-right: 0.4rem;
+  }
+}

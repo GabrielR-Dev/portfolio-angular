@@ -1,0 +1,56 @@
+<section class="skills-cursos">
+  <div class="container">
+    <h2 class="section-title">Cursos y Formación</h2>
+
+    <div class="cursos-list">
+      @for (course of courses; track course.id) {
+        <div class="curso-card">
+          <div class="curso-card__line"></div>
+          <div class="curso-card__dot"></div>
+          <div class="curso-card__content">
+            <span class="curso-card__date">{{ course.date }}</span>
+            <h3 class="curso-card__title">{{ course.title }}</h3>
+            @if (course.institution) {
+              <span class="curso-card__institution">{{ course.institution }}</span>
+            }
+            <p class="curso-card__desc">{{ course.description }}</p>
+            @if (course.imageUrl) {
+              <div class="curso-card__image">
+                <img [src]="course.imageUrl" [alt]="'Certificado ' + course.title" loading="lazy">
+              </div>
+            }
+            @if (course.badgeLink) {
+              <a [href]="course.badgeLink" target="_blank" rel="noopener" class="btn btn-primary curso-card__badge-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+                Ver credencial
+              </a>
+            }
+            @if (course.technologies) {
+              <div class="curso-card__techs">
+                @for (tech of course.technologies; track tech) {
+                  <span class="curso-card__tech-icon">
+                    @switch (tech) {
+                      @case ('html') { <img src="img/icons/html-5.png" alt="HTML"> }
+                      @case ('css') { <img src="img/icons/css-3.png" alt="CSS"> }
+                      @case ('javascript') { <img src="img/icons/js.png" alt="JavaScript"> }
+                      @case ('bootstrap') { <img src="img/icons/Bootstrap_logo.svg.png" alt="Bootstrap"> }
+                      @case ('java') { <img src="img/icons/java.png" alt="Java"> }
+                      @case ('mysql') { <img src="img/icons/mysl.png" alt="MySQL"> }
+                      @case ('postgresql') { <img src="img/icons/Postgresql.png" alt="PostgreSQL"> }
+                      @case ('spring') { <img src="img/icons/spring-icon.svg" alt="Spring"> }
+                      @case ('aws') { <img src="img/icons/aws-icon.webp" alt="AWS"> }
+                      @case ('git') { <img src="img/icons/git-icon.svg" alt="Git"> }
+                      @case ('github') { <img src="img/icons/GitHub.png" alt="GitHub"> }
+                    }
+                  </span>
+                }
+              </div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

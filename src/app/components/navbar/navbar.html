@@ -1,0 +1,34 @@
+<nav class="navbar">
+  <div class="container navbar__inner">
+    <a class="navbar__logo" routerLink="/inicio" (click)="closeMenu()">
+      <span class="navbar__logo-letter navbar__logo-letter--r">R</span><span class="navbar__logo-letter navbar__logo-letter--g">G</span><span class="navbar__logo-letter navbar__logo-letter--dot">.</span>
+    </a>
+
+    <button
+      class="navbar__hamburger"
+      [class.active]="isMenuOpen"
+      (click)="toggleMenu()"
+      aria-label="Toggle menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="navbar__links" [class.open]="isMenuOpen">
+      @for (item of navItems; track item.label) {
+        <li>
+          <a
+            class="navbar__link"
+            [routerLink]="item.route"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: item.route === '/inicio' }"
+            (click)="closeMenu()"
+          >
+            {{ item.label }}
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</nav>

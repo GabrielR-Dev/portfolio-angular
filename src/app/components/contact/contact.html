@@ -1,0 +1,39 @@
+<section class="contact">
+  <div class="circles">
+    <div class="circle circle--1"></div>
+    <div class="circle circle--2"></div>
+    <div class="circle circle--3"></div>
+  </div>
+
+  <div class="container">
+    <h2 class="section-title section-title--white">Trabajemos juntos.</h2>
+
+    <p class="contact__intro">
+      ¿Tienes un proyecto en mente o te gustaría colaborar?<br>
+      No dudes en contactarme. Estaré encantado de escuchar tus ideas.
+    </p>
+
+    <div class="contact__grid">
+      <a class="contact-card" href="mailto:{{ info.email }}">
+        <div class="contact-card__icon">
+          <img src="img/icons/gmail.png" alt="Email">
+        </div>
+        <h3 class="contact-card__title">Email</h3>
+      </a>
+
+      <a class="contact-card" href="https://github.com/{{ info.github }}" target="_blank" rel="noopener">
+        <div class="contact-card__icon">
+          <img src="img/icons/GitHub.png" alt="GitHub">
+        </div>
+        <h3 class="contact-card__title">GitHub</h3>
+      </a>
+
+      <a class="contact-card" href="https://linkedin.com/in/{{ info.linkedin }}" target="_blank" rel="noopener">
+        <div class="contact-card__icon">
+          <img src="img/icons/linkedin.png" alt="LinkedIn">
+        </div>
+        <h3 class="contact-card__title">LinkedIn</h3>
+      </a>
+    </div>
+  </div>
+</section>
